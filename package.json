@@ -1,0 +1,21 @@
+{
+  "name": "web",
+  "version": "1.0.0",
+  "description": "web (espress e mysql)",
+  "license": "ISC",
+  "author": "Anna",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "12": "^1.0.2",
+    "express": "^5.2.1",
+    "install": "^0.13.0",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.22.3",
+    "npm": "^11.14.1"
+  }
+}
